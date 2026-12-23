@@ -1,0 +1,31 @@
+name: Limpeza de historico
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  limpar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Criar branch sem historico antigo
+        run: |
+          set -eu
+          test -f yati-pintar/yati-pintar-protegido.html
+          test "$(stat -c%s yati-pintar/yati-pintar-protegido.html)" = "1880670"
+          test ! -e yati/paginas/pagina-02.jpg
+          echo "Ficheiros atuais:"
+          git ls-files
+          if git ls-files | grep -qi '\.pdf$'; then echo 'PDF ainda presente no conteudo atual'; exit 1; fi
+          git config user.name "GetCreativeSkills"
+          git config user.email "GetCreativeSkills@users.noreply.github.com"
+          git checkout --orphan historico-limpo
+          mv -f yati-pintar/yati-pintar-protegido.html yati-pintar/index.html
+          git add -A
+          test "$(stat -c%s yati-pintar/index.html)" = "1880670"
+          git ls-files
+          git commit -m "YATi livro interativo protegido"
+          git push origin historico-limpo:refs/heads/historico-limpo
