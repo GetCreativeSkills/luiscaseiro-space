@@ -4,56 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jogos e Livros | Luís Caseiro</title>
-<meta name="description" content="Jogos e livros de Luís Caseiro: ATHIS e YATi — jogos de tabuleiro, jogos arcade e livros.">
+<meta name="description" content="Jogos e livros de Luís Caseiro: ATHIS e YATi — jogos de tabuleiro, jogos arcade e histórias ilustradas.">
 <link rel="canonical" href="https://luiscaseiro.com/jogos-e-livros/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Jogos e Livros | Luís Caseiro">
-<meta property="og:description" content="Histórias que se jogam, jogos que contam histórias. ATHIS e YATi.">
+<meta property="og:description" content="Histórias que se jogam, mundos que se leem. ATHIS e YATi.">
 <meta property="og:url" content="https://luiscaseiro.com/jogos-e-livros/">
 <style>
-:root{--laranja:#e86a17;--escuro:#1d2b36;--cinza:#5b7183;--gelo:#eaf6fb}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--escuro);line-height:1.6}a{color:var(--laranja)}
-.site-header{position:fixed;inset:0 0 auto 0;background:rgba(255,255,255,.97);box-shadow:0 2px 14px rgba(0,0,0,.10);z-index:50}
-.bar{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 20px;gap:16px}
-.logo{font-size:1.5rem;font-weight:800;color:var(--escuro);text-decoration:none}.logo span{color:var(--laranja)}
-.navmenu ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-.navmenu a{text-decoration:none;color:var(--escuro);font-weight:700;font-size:.9rem;letter-spacing:.04em}
-.navmenu a.active,.navmenu a:hover{color:var(--laranja)}
-.menu-toggle{display:none;border:1px solid var(--laranja);background:#fff;color:var(--escuro);border-radius:8px;padding:8px 12px;font-weight:700;cursor:pointer}
-@media(max-width:900px){.menu-toggle{display:block}.navmenu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 14px 24px rgba(0,0,0,.14);padding:14px 20px}.navmenu.open{display:block}.navmenu ul{flex-direction:column;gap:12px}}
-.hero{padding:170px 20px 80px;text-align:center;background:linear-gradient(180deg,#fff,#fdf3ec)}
-.eyebrow{text-transform:uppercase;letter-spacing:.22em;color:var(--laranja);font-weight:800;font-size:.85rem}
-h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.12;margin:16px auto;max-width:900px}
-.lead{max-width:760px;margin:auto;color:var(--cinza);font-size:1.15rem}
-.hero .btn{display:inline-block;margin:28px 8px 0;padding:13px 26px;border-radius:999px;background:var(--laranja);color:#fff;text-decoration:none;font-weight:700}
-.hero .btn.alt{background:#fff;color:var(--escuro);border:2px solid var(--escuro)}
-section{padding:56px 20px}section.alt{background:var(--gelo)}.wrap{max-width:1080px;margin:auto}
-h2{font-size:2rem;margin:0 0 8px}.sub{color:var(--cinza);margin:0 0 28px}
+:root{--azul:#0b3d5c;--rio:#0b6fa4;--gelo:#e8f4fb;--laranja:#f28c28;--tinta:#16303f;--muted:#5b7183}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--tinta);line-height:1.6}
+a{color:var(--rio)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.site-header{position:sticky;top:0;background:#fff;box-shadow:0 2px 12px rgba(11,61,92,.12);z-index:10}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1100px;margin:0 auto}
+.logo{font-size:1.35rem;font-weight:800;color:var(--azul);text-decoration:none}.logo span{color:var(--laranja)}
+.menu-toggle{display:none;border:1px solid var(--rio);background:#fff;border-radius:8px;padding:8px 12px;font-weight:700;color:var(--azul);cursor:pointer}
+.navmenu ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.navmenu a{text-decoration:none;color:var(--tinta);font-weight:600;font-size:.95rem}
+.navmenu a:hover,.navmenu a.active{color:var(--laranja)}
+.hero{background:linear-gradient(135deg,var(--azul),var(--rio));color:#fff;padding:84px 0 76px;text-align:center}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.8rem;opacity:.85;margin:0}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:14px 0}
+.hero p{max-width:720px;margin:0 auto 26px;font-size:1.1rem;opacity:.95}
+.btn{display:inline-block;background:var(--laranja);color:#fff;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700;margin:0 6px}
+.btn.sec{background:transparent;border:2px solid var(--azul);color:var(--azul)}
+.hero .btn.sec{border-color:#fff;color:#fff}
+section{padding:64px 0}section.alt{background:var(--gelo)}
+h2{font-size:2rem;color:var(--azul);margin:0 0 8px}.lead{color:var(--muted);max-width:720px;margin:0 0 30px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:#fff;border-radius:16px;padding:26px;box-shadow:0 8px 26px rgba(0,0,0,.08)}
-.icon{font-size:2.2rem}.tag{display:inline-block;background:#fdf3ec;color:var(--laranja);border-radius:999px;padding:3px 12px;font-size:.78rem;font-weight:800;margin:12px 0 4px}
-.card h3{margin:8px 0 6px;font-size:1.35rem}.card p{margin:0;color:var(--cinza)}
-.meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px;font-size:.9rem;font-weight:700}
-.cta{text-align:center}.cta .btn{display:inline-block;background:var(--laranja);color:#fff;text-decoration:none;font-weight:700;padding:13px 28px;border-radius:999px}
-footer{background:var(--escuro);color:#dbe7ee;text-align:center;padding:40px 20px}footer a{color:#fff;margin:0 10px}
+.card{background:#fff;border-radius:16px;padding:26px;box-shadow:0 8px 24px rgba(11,61,92,.10)}
+.tag{display:inline-block;background:var(--gelo);color:var(--azul);border-radius:999px;padding:3px 12px;font-size:.78rem;font-weight:700}
+.card h3{margin:12px 0 8px;color:var(--azul);font-size:1.3rem}.card p{margin:0;color:var(--muted)}
+.card p a{font-weight:700}
+.cta{text-align:center}
+footer{background:var(--azul);color:#d7ecf7;padding:36px 0;text-align:center}
+footer a{color:#fff;margin:0 10px;text-decoration:none}
+@media(max-width:860px){.menu-toggle{display:block}.navmenu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 12px 24px rgba(11,61,92,.16);padding:10px 20px 18px}.navmenu.open{display:block}.navmenu ul{flex-direction:column;gap:12px}}
 </style>
 </head>
 <body>
 <header class="site-header"><div class="bar"><a class="logo" href="../">Luís <span>Caseiro</span></a><button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" onclick="var n=document.querySelector('.navmenu');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰ Menu</button><nav class="navmenu"><ul><li><a href="../">INÍCIO</a></li><li><a href="../about.html">SOBRE</a></li><li><a href="../services.html">SERVIÇOS</a></li><li><a href="../jogos-e-livros/" class="active">JOGOS E LIVROS</a></li><li><a href="../portfolio.html">PORTFÓLIO</a></li><li><a href="../contact.html">CONTACTO</a></li></ul></nav></div></header>
 <main>
-<div class="hero"><p class="eyebrow">Jogos e Livros</p><h1>Histórias que se jogam, jogos que contam histórias.</h1><p class="lead">Descobre os universos de ATHIS e YATi — jogos de tabuleiro, jogos arcade e livros criados por Luís Caseiro.</p><a class="btn" href="#jogos">Ver jogos</a><a class="btn alt" href="#livros">Ver livros</a></div>
-<section id="jogos"><div class="wrap"><h2>Jogos de tabuleiro e arcade</h2><p class="sub">Jogos criados por Luís Caseiro.</p><div class="grid">
-<article class="card"><div class="icon" aria-hidden="true">🌊</div><span class="tag">Jogo de tabuleiro</span><h3>ATHIS — A Travessia do Rio</h3><p>Um jogo de estratégia e memória passado nas margens do rio Arunca, onde cada travessia esconde uma nova lenda.</p><div class="meta"><span>2–4 jogadores</span><span>30–45 min</span><span>8+</span></div></article>
-<article class="card"><div class="icon" aria-hidden="true">❄️</div><span class="tag">Jogo de tabuleiro</span><h3>YATi — A Expedição</h3><p>Uma expedição pelas montanhas geladas em busca do YATi, o guardião das neves eternas.</p><div class="meta"><span>2–5 jogadores</span><span>45–60 min</span><span>10+</span></div></article>
-<article class="card"><div class="icon" aria-hidden="true">🛡️</div><span class="tag">Jogo arcade</span><h3>ATHIS — Guardião do Arunca</h3><p>Jogo arcade no universo ATHIS: defende o rio Arunca.</p><div class="meta"><span>Arcade</span><span><a href="../athis-guardiao-do-arunca/">Jogar</a></span></div></article>
-<article class="card"><div class="icon" aria-hidden="true">☃️</div><span class="tag">Jogo arcade</span><h3>YATi — Batalha de Neve</h3><p>Jogo arcade no universo YATi: batalha de neve no Himalaia.</p><div class="meta"><span>Arcade</span><span><a href="../yati-batalha-de-neve/">Jogar</a></span></div></article>
+<section class="hero"><div class="wrap"><p class="eyebrow">Jogos e Livros</p><h1>Histórias que se jogam,<br>mundos que se leem.</h1><p>Jogos de tabuleiro, jogos arcade e livros criados por Luís Caseiro — ATHIS, YATi e as histórias que os ligam.</p><a class="btn" href="#jogos">Ver jogos</a><a class="btn sec" href="#livros">Ver livros</a></div></section>
+<section id="jogos"><div class="wrap"><h2>Jogos</h2><p class="lead">Jogos de tabuleiro e jogos arcade criados por Luís Caseiro.</p><div class="grid">
+<article class="card"><span class="tag">Jogo de tabuleiro</span><h3>ATHIS</h3><p>Uma aventura de estratégia nas margens do rio Arunca, onde cada decisão muda o curso da história.</p></article>
+<article class="card"><span class="tag">Jogo de tabuleiro</span><h3>YATi</h3><p>Uma expedição pelas montanhas geladas em busca do YATi, o guardião das neves eternas.</p></article>
+<article class="card"><span class="tag">Jogo arcade</span><h3>ATHIS — Guardião do Arunca</h3><p>Jogo arcade no universo ATHIS: defende o rio Arunca.</p><p><a href="../athis-guardiao-do-arunca/">Jogar →</a></p></article>
+<article class="card"><span class="tag">Jogo arcade</span><h3>YATi — Batalha de Neve</h3><p>Jogo arcade no universo YATi: batalha de neve no Himalaia.</p><p><a href="../yati-batalha-de-neve/">Jogar →</a></p></article>
 </div></div></section>
-<section id="livros" class="alt"><div class="wrap"><h2>Livros</h2><p class="sub">Livros criados por Luís Caseiro.</p><div class="grid">
-<article class="card"><div class="icon" aria-hidden="true">📖</div><span class="tag">Livro ilustrado</span><h3>ATHIS e YATi</h3><p>Dois universos, duas lendas: o rio e a montanha encontram-se numa coleção de contos ilustrados.</p><div class="meta"><span>Contos</span><span>Ilustrado</span></div></article>
+<section id="livros" class="alt"><div class="wrap"><h2>Livros</h2><p class="lead">Livros ilustrados e histórias que podem ser partilhadas.</p><div class="grid">
+<article class="card"><span class="tag">Livro ilustrado</span><h3>ATHIS e YATi</h3><p>Dois universos, duas lendas: o rio e a montanha encontram-se numa coleção de contos ilustrados.</p></article>
 </div></div></section>
-<section class="cta"><div class="wrap"><h2>Queres encomendar ou saber mais?</h2><p class="sub">Fala comigo sobre jogos, livros, apresentações e parcerias.</p><a class="btn" href="../contact.html">Entrar em contacto</a></div></section>
+<section class="cta"><div class="wrap"><h2>Queres encomendar ou saber mais?</h2><p class="lead" style="margin-left:auto;margin-right:auto">Fala comigo sobre jogos, livros, apresentações e parcerias.</p><a class="btn" href="../contact.html">Entrar em contacto</a><a class="btn sec" href="../portfolio.html">Ver portefólio</a></div></section>
 </main>
-<footer><p><a href="../">Início</a><a href="../about.html">Sobre</a><a href="../services.html">Serviços</a><a href="../portfolio.html">Portefólio</a><a href="../contact.html">Contacto</a></p><p>© <span id="ano"></span> Luís Caseiro. Todos os direitos reservados.</p></footer>
+<footer><div class="wrap"><p><a href="../">Início</a><a href="../about.html">Sobre</a><a href="../services.html">Serviços</a><a href="../portfolio.html">Portefólio</a><a href="../contact.html">Contacto</a></p><p>© <span id="ano"></span> Luís Caseiro. Todos os direitos reservados.</p></div></footer>
 <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
 </body>
 </html>
